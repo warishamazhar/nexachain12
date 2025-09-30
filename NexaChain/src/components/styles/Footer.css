@@ -1,0 +1,11 @@
+body {
+  background-color: rgb(241, 237, 237);
+}
+div.footer {
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  background-color: black;
+  color: #e8dfca;
+  width: 100%;
+}
